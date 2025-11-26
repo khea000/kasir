@@ -1,0 +1,184 @@
+body {
+    background: #f2f2f4;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+}
+
+/* WRAPPER */
+.nota-container {
+    max-width: 420px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 28px rgba(0,0,0,0.12);
+    padding: 0 0 28px 0;
+}
+
+/* HEADER BUTTON AREA */
+.nota-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px 0 24px;
+}
+
+/* BUTTON */
+.btn-print, .btn-back {
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 7px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.25s ease;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+.btn-print:hover, .btn-back:hover {
+    background: #333;
+}
+
+/* CONTENT */
+.nota-content {
+    padding: 0 24px;
+}
+
+/* STORE HEADER */
+.toko-header {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.toko-header h1 {
+    font-size: 22px;
+    color: #111;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.toko-header p {
+    color: #666;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* DIVIDER */
+.divider {
+    border-bottom: 1.5px solid #e0e0e0;
+    margin: 16px 0;
+}
+
+/* INFORMATION BLOCK */
+.transaksi-info, .pelanggan-info, .summary-section {
+    margin-bottom: 16px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.pelanggan-info h3, .items-section h3 {
+    font-size: 15px;
+    color: #111;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* ITEMS TABLE */
+.items-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.items-table th {
+    background: #f2f2f4;
+    color: #555;
+    font-weight: 600;
+    padding: 6px 4px;
+    border-bottom: 1px solid #ddd;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.items-table td {
+    padding: 5px 4px;
+    border-bottom: 1px solid #f2f2f4;
+    color: #333;
+}
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+/* SUMMARY */
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.summary-row.total {
+    font-size: 17px;
+    font-weight: 700;
+    color: #000;
+}
+
+/* PAYMENT TAG */
+.payment-method {
+    background: #ececec;
+    color: #333;
+    border-radius: 30px;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* FOOTER */
+.nota-footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #777;
+    font-size: 13px;
+}
+
+.thank-you {
+    font-size: 15px;
+    color: #111;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.footer-note {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* SUCCESS MESSAGE */
+.success-message {
+    margin-top: 12px;
+    color: #222;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-message i {
+    margin-right: 6px;
+}
+
+/* PRINT MODE */
+@media print {
+    body { background: #fff; }
+    .nota-header, .btn-back { display: none !important; }
+    .nota-container { box-shadow: none; border-radius: 0; }
+}
